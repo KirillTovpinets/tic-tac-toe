@@ -1,16 +1,21 @@
 
-> tic-tac-toe@0.1.0 build
+> tic-tac-toe@0.1.0 build /home/kiryl-toupinets/Documents/projects/resume/packages/tic-tac-toe
 > react-scripts --openssl-legacy-provider build
 
 Creating an optimized production build...
+(node:207871) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
 Compiled successfully.
 
 File sizes after gzip:
 
-  85.74 KB  build/static/js/2.5970a42f.chunk.js
-  2.08 KB   build/static/js/main.4d3cf101.chunk.js
-  762 B     build/static/js/runtime~main.a8a9905a.js
-  736 B     build/static/css/main.f3a20b30.chunk.css
+  86.08 KB  build/static/js/2.7523af95.chunk.js
+  2.08 KB   build/static/js/main.fb6153b0.chunk.js
+  765 B     build/static/js/runtime~main.a8a9905a.js
+  736 B     build/static/css/main.0ad8b498.chunk.css
 
 The project was built assuming it is hosted at the server root.
 You can control this with the homepage field in your package.json.

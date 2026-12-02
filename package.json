@@ -20,7 +20,7 @@
     "redux": "^4.0.1",
     "strava-v3": "^1.14.0"
   },
-  "devDependecies":{
+  "devDependecies": {
     "tsconfig": "workspace:*"
   },
   "scripts": {
@@ -45,7 +45,8 @@
     ]
   },
   "devDependencies": {
-    "tsconfig": "workspace:*",
-    "lodash": "^4.17.11"
+    "eslint": "5.16.0",
+    "lodash": "^4.17.11",
+    "tsconfig": "workspace:*"
   }
 }
